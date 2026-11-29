@@ -1,8 +1,8 @@
 FIRST DAY AT COLLEGE
 ====================
 
-On my first day, the professor walked in carrying ____.
-Attendance was taken by ____.
+On my first day, the professor walked in carrying a hamster on a treadmill.
+Attendance was taken by deleting System32 for performance.
 The canteen's special of the day was ____.
 My new best friend introduced themselves as ____.
 In the lab, every computer was mysteriously running ____.
