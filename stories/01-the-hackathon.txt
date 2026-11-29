@@ -1,9 +1,9 @@
 THE HACKATHON
 =============
 
-At 3 AM, our team decided to build ____.
-The judges were mostly impressed, except for the one who was ____.
+At 3 AM, our team decided to build a goat named Kubernetes.
+The judges were mostly impressed, except for the one who was an AI that only speaks in Bollywood dialogues.
 Our backend was powered entirely by ____.
 When the demo crashed, our team lead calmly said "____".
-The WiFi password turned out to be ____.
+The WiFi password turned out to be deleting System32 for performance.
 We didn't win, but we did get a special award for ____.
