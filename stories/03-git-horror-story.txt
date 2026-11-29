@@ -5,5 +5,5 @@ I typed `git push --force` and suddenly ____.
 My merge conflict was so bad that ____.
 `git blame` revealed the bug was written by ____.
 The commit message just said "____".
-To undo everything, the senior dev asked me to ____.
+To undo everything, the senior dev asked me to the ghost of Internet Explorer.
 Now every time I hear "rebase", I ____.
