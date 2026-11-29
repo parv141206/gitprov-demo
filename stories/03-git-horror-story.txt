@@ -1,9 +1,9 @@
 A GIT HORROR STORY
 ==================
 
-I typed `git push --force` and suddenly ____.
-My merge conflict was so bad that ____.
-`git blame` revealed the bug was written by ____.
+I typed `git push --force` and suddenly a PowerPoint with 400 transitions.
+My merge conflict was so bad that a goat named Kubernetes.
+`git blame` revealed the bug was written by a hamster on a treadmill.
 The commit message just said "____".
 To undo everything, the senior dev asked me to ____.
 Now every time I hear "rebase", I ____.
