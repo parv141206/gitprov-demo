@@ -1,9 +1,9 @@
 THE HACKATHON
 =============
 
-At 3 AM, our team decided to build ____.
-The judges were mostly impressed, except for the one who was ____.
+At 3 AM, our team decided to build an AI that only speaks in Bollywood dialogues.
+The judges were mostly impressed, except for the one who was fixed bug, created 3 more.
 Our backend was powered entirely by ____.
-When the demo crashed, our team lead calmly said "____".
+When the demo crashed, our team lead calmly said ""have you tried turning it off and on again"".
 The WiFi password turned out to be ____.
 We didn't win, but we did get a special award for ____.
